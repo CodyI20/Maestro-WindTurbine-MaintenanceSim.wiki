@@ -1,12 +1,70 @@
+# Prototypes
+
 https://github.com/user-attachments/assets/a12bba2e-1006-46a4-8eab-6107f512a0a4
 
 This is the first prototype of the drone movement and camera feed display inside Unreal Engine.
 
+
+https://github.com/user-attachments/assets/a860b61d-bcb7-4a45-b2c9-9bd6f20987c4
+
+This is the polished prototype which includes full and smooth movement options, including gamepad support and the first person template.
+
+
+
 # Process
-The drone is a pawn which gets possessed by the player using a special key ('F' at this stage of the prototype). It then uses Unreal Engine flight controls alongside blueprint code which allows for smooth, somewhat realistic, movement. This is currently done via the IMC_Default input mapping context, meaning ('W','A','S','D') for movement along the XY plane and a custom ('Q', 'E') for movement on the Z axis.
+The drone is a pawn which gets possessed by the player using a special key, dictated by the IA_Toggle input action (one important aspect to note is that the IA_Toggle needs to have a "Pressed" trigger added, to prevent the action from being activated constantly while the toggle button is being held down). It uses Unreal Engine flight controls, via the "FloatingPawnMovement" component. The possession, movement and camera logic is currently done using blueprints. 
 
-The TV is comprised of a screen, which has a material with a render target texture. The render target's content is dictated by the SceneCaptureComponent 2D found on the drone (aka the drone camera).
+Unreal Engine uses a smart system for the input commands, which allows for easy scalability and reacts extremely well to change. It is done via the **Input Mapping Context**. In Epic developers' words:
 
+<<The basic structure of an Input Mapping Context is a hierarchy with a list of Input Actions at the top level. Under the Input Action level is a list of user inputs that can trigger each Input Action, such as keys, buttons, and movement axes.
+
+The bottom level contains a list of Input Triggers and Input Modifiers for each user input, which you can use to determine how an input's raw value is filtered or processed, and what restrictions it must meet in order to drive the Input Action at the top of its hierarchy.>>[Unreal Engine Documentation  - Enhanced Input](https://dev.epicgames.com/documentation/en-us/unreal-engine/enhanced-input-in-unreal-engine#:~:text=The%20basic%20structure,of%20its%20hierarchy.)
+
+Currently the project uses the default Input Mapping Context (IMC for short), namely the "IMC_Default". It is, however, adapted to the needs of the application, with new actions ("IA_Toggle", "IA_UpDown") and updated previously existing ones.
+
+# Controls
+
+As previously mentioned, the controls are highly and easily customizable, however, the current layout is as follows:
+
+### Keyboard & Mouse:
+
+'W','A','S','D' - Movement on the XY plane ('W'/'S' - Forward/Backward; 'A'/'D' - Strafe left/right)
+
+'Q', 'E' - Movement on the Z-axis ('Q'/'E' - Upwards/Downwards)
+
+Mouse XY movement - Look around
+
+'F' - Toggle drone
+
+### Gamepad (Xbox for reference):
+
+Left joystick - Movement on the XY plane
+
+LT/RT - Movement on the Z-axis (LT - Downwards; RT - Upwards)
+
+Right joystick - Look around
+
+Top face button ('Y') - Toggle drone
+
+
+-----------------------------------------------------------------------------------
+
+
+_**NOTE: The Up/Down camera look movement is clamped to avoid unnatural behavior.**_
+
+
+## TV
+
+The TV is comprised of a screen, whose material takes in a render target texture. The render target's content is dictated by the SceneCaptureComponent2D found on the drone, conveniently named "DroneCamera".
+
+Its inner workings are quite straightforward, since the Unreal Engine components take care of everything related to displaying the camera feed. [Unreal Engine Documentation - Screen Capture 2D](https://dev.epicgames.com/documentation/en-us/unreal-engine/1.7---scene-capture-2d?application_version=4.27)
+
+The connection between the Render Target and the SceneCaptureComponent2D is done via a blueprint located on the TV actor, which searches for the DroneCamera(SceneCaptureComponent2D Object Reference) and assigns its contents to the Render Target, which is then used set onto the material.
+
+<img width="1865" height="484" alt="image" src="https://github.com/user-attachments/assets/2339e9e7-3ef2-4ac0-98c5-113b025f7efd" />
+
+
+<img width="1563" height="867" alt="image" src="https://github.com/user-attachments/assets/98a22773-ae82-4910-bb00-734d83b4ef9e" />
 
 
 
@@ -17,3 +75,6 @@ I would like to express my gratitude towards these two tutorials that made the r
 
 [Unreal Engine drone tutorial](https://www.youtube.com/watch?v=-Ck8Jteqq-E&list=PLGHeZfzv8qXfopKVaAoja1MCfnhYyWg_k&index=3&ab_channel=ReidsChannel)
 
+[Unreal Engine Documentation - Enhanced Input](https://dev.epicgames.com/documentation/en-us/unreal-engine/enhanced-input-in-unreal-engine#:~:text=The%20basic%20structure,of%20its%20hierarchy.)
+
+[Unreal Engine Documentation - Screen Capture 2D](https://dev.epicgames.com/documentation/en-us/unreal-engine/1.7---scene-capture-2d?application_version=4.27)
