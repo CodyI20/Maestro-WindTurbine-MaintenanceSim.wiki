@@ -10,6 +10,9 @@ https://github.com/user-attachments/assets/a860b61d-bcb7-4a45-b2c9-9bd6f20987c4
 This is the polished prototype which includes full and smooth movement options, including gamepad support and the first person template.
 
 
+[ VR PROTOTYPE VIDEO HERE ]
+
+
 
 # Process
 The drone is a pawn which gets possessed by the player using a special key, dictated by the IA_Toggle input action (one important aspect to note is that the IA_Toggle needs to have a "Pressed" trigger added, to prevent the action from being activated constantly while the toggle button is being held down). It uses Unreal Engine flight controls, via the "FloatingPawnMovement" component. The possession, movement and camera logic is currently done using blueprints. 
