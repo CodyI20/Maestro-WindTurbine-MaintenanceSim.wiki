@@ -1,6 +1,6 @@
 # Prototypes
 
-https://github.com/user-attachments/assets/a12bba2e-1006-46a4-8eab-6107f512a0a4
+https://github.com/user-attachments/assets/31a282db-145f-41f0-bff5-77acad18389d
 
 This is the first prototype of the drone movement and camera feed display inside Unreal Engine.
 
