@@ -10,7 +10,10 @@ https://github.com/user-attachments/assets/a860b61d-bcb7-4a45-b2c9-9bd6f20987c4
 This is the polished prototype which includes full and smooth movement options, including gamepad support and the first person template.
 
 
-[ VR PROTOTYPE VIDEO HERE ]
+https://github.com/user-attachments/assets/49ecb2b9-56f7-482c-81c7-1dd17fdf1eb3
+
+This is the pre-alpha VR gameplay footage of the drone with all the interactions present in the version
+
 
 
 
