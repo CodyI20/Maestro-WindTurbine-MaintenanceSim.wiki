@@ -35,3 +35,14 @@ Inside the blueprint of BP_VRCharacter, I added a braking friction of 8.0 to the
 
 ## Prevent catapult velocity
 
+To prevent the player from catapulting themselves high up, instead of climbing it up the way it's supposed to be, blueprint code was added. It takes the velocity and multiplies it by a damping variable (usually 0.9), until it hits zero. This is only done for the Z-Axis, as the air friction settings from the previous section, also help prevent that for other axises. Additionally, it also allows for easier tweaking in the future, e.g. making the damping value increasingly lower, to give a feeling of building difficulty when climbing up. This would then be executed inside the update function / event tick.
+
+<img width="947" height="535" alt="image" src="https://github.com/user-attachments/assets/23a9ac32-8e55-49f0-8a4e-32bb0b36dc41" />
+
+## Cap climbing height
+
+The player should only be allowed to climb up a certain local height. For that, some more blueprint code was added. A current height is being updated as the character progressively climbs down. The code checks whether the character is higher up than the current height value, and if so, slides the player down towards the last saved height, in case the hands are not holding on to something. 
+
+<img width="1180" height="337" alt="image" src="https://github.com/user-attachments/assets/1c3ccb25-5e31-4833-8a9e-f40ae1037346" />
+<img width="1073" height="512" alt="image" src="https://github.com/user-attachments/assets/0f40446b-81ca-4b01-b39b-55e32e97a199" />
+<img width="841" height="295" alt="image" src="https://github.com/user-attachments/assets/f897b8e9-2e29-488f-b817-ceaf0d21cc2f" />
