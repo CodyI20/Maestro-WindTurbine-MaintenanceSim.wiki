@@ -68,7 +68,7 @@ Right controller joystick Y-axis (aka up-down): **Camera pitch**
 
 Right controller top face button ('B'): **Toggle drone**
 
-<img width="1535" height="679" alt="image" src="https://github.com/user-attachments/assets/7807e388-976e-485b-bb30-13d823a88822" />
+<img width="1024" height="450" alt="image" src="https://github.com/user-attachments/assets/7807e388-976e-485b-bb30-13d823a88822" />
 
 
 -----------------------------------------------------------------------------------
@@ -87,10 +87,10 @@ Its inner workings are quite straightforward, since the Unreal Engine components
 
 The connection between the Render Target and the SceneCaptureComponent2D is done via a blueprint located on the TV actor, which searches for the DroneCamera(SceneCaptureComponent2D Object Reference) and assigns its contents to the Render Target, which is then used set onto the material.
 
-<img width="1865" height="484" alt="image" src="https://github.com/user-attachments/assets/2339e9e7-3ef2-4ac0-98c5-113b025f7efd" />
+<img width="1500" height="450" alt="image" src="https://github.com/user-attachments/assets/2339e9e7-3ef2-4ac0-98c5-113b025f7efd" />
 
 
-<img width="1563" height="867" alt="image" src="https://github.com/user-attachments/assets/98a22773-ae82-4910-bb00-734d83b4ef9e" />
+<img width="1200" height="550" alt="image" src="https://github.com/user-attachments/assets/98a22773-ae82-4910-bb00-734d83b4ef9e" />
 
 
 
