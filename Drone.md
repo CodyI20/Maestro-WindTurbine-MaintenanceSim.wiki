@@ -26,7 +26,7 @@ Unreal Engine uses a smart system for the input commands, which allows for easy 
 
 The bottom level contains a list of Input Triggers and Input Modifiers for each user input, which you can use to determine how an input's raw value is filtered or processed, and what restrictions it must meet in order to drive the Input Action at the top of its hierarchy.>>[Unreal Engine Documentation  - Enhanced Input](https://dev.epicgames.com/documentation/en-us/unreal-engine/enhanced-input-in-unreal-engine#:~:text=The%20basic%20structure,of%20its%20hierarchy.)
 
-Currently the project uses the default Input Mapping Context (IMC for short), namely the "IMC_Default". It is, however, adapted to the needs of the application, with new actions ("IA_Toggle", "IA_UpDown") and updated previously existing ones.
+Currently, the project uses the default Input Mapping Context (IMC for short), namely the "IMC_Default". It is, however, adapted to the needs of the application, with new actions ("IA_Toggle", "IA_UpDown") and updated previously existing ones.
 
 # Controls
 
@@ -34,23 +34,39 @@ As previously mentioned, the controls are highly and easily customizable, howeve
 
 ### Keyboard & Mouse:
 
-'W','A','S','D' - Movement on the XY plane ('W'/'S' - Forward/Backward; 'A'/'D' - Strafe left/right)
+'W','A','S','D':  Movement on the XY plane ('W'/'S' - Forward/Backward; 'A'/'D' - Strafe left/right)
 
-'Q', 'E' - Movement on the Z-axis ('Q'/'E' - Upwards/Downwards)
+'Q', 'E':  Movement on the Z-axis ('Q'/'E' - Downwards/Upwards)
 
-Mouse XY movement - Look around
+Mouse X movement: Turn around
 
-'F' - Toggle drone
+Mouse Y movement: Camera pitch
+
+'F': Toggle drone
 
 ### Gamepad (Xbox for reference):
 
-Left joystick - Movement on the XY plane
+Left joystick:  Movement on the XY plane
 
-LT/RT - Movement on the Z-axis (LT - Downwards; RT - Upwards)
+LT/RT: Movement on the Z-axis (LT - Downwards; RT - Upwards)
 
-Right joystick - Look around
+Right joystick X-axis (aka left-right): Turn around
 
-Top face button ('Y') - Toggle drone
+Right joystick Y-axis (aka up-down): Camera pitch
+
+Top face button ('Y'): Toggle drone
+
+### VR controllers (Meta Quest 3 for reference):
+
+Left controller joystick: Movement on the XY plane
+
+Left controller Trigger/Right controller Trigger: Movement on the Z-axis (LT - Downwards; RT - Upwards)
+
+Right controller joystick X-axis (aka left-right ): Look around
+
+Right controller joystick Y-axis (aka up-down): Camera pitch
+
+Right controller top face button ('B'): Toggle drone
 
 
 -----------------------------------------------------------------------------------
