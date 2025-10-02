@@ -34,7 +34,7 @@ As previously mentioned, the controls are highly and easily customizable, howeve
 
 ### Keyboard & Mouse:
 
-'W','A','S','D':  _**Movement on the XY plane ('W'/'S' - Forward/Backward; 'A'/'D' - Strafe left/right)**_
+'W','A','S','D':  **Movement on the XY plane ('W'/'S' - Forward/Backward; 'A'/'D' - Strafe left/right)**
 
 'Q', 'E':  **Movement on the Z-axis ('Q'/'E' - Downwards/Upwards)**
 
