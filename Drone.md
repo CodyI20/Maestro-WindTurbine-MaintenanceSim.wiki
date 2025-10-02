@@ -34,39 +34,39 @@ As previously mentioned, the controls are highly and easily customizable, howeve
 
 ### Keyboard & Mouse:
 
-'W','A','S','D':  Movement on the XY plane ('W'/'S' - Forward/Backward; 'A'/'D' - Strafe left/right)
+'W','A','S','D':  **Movement on the XY plane ('W'/'S' - Forward/Backward; 'A'/'D' - Strafe left/right)**
 
-'Q', 'E':  Movement on the Z-axis ('Q'/'E' - Downwards/Upwards)
+'Q', 'E':  **Movement on the Z-axis ('Q'/'E' - Downwards/Upwards)**
 
-Mouse X movement: Turn around
+Mouse X movement: **Turn around**
 
-Mouse Y movement: Camera pitch
+Mouse Y movement: **Camera pitch**
 
-'F': Toggle drone
+'F': **Toggle drone**
 
 ### Gamepad (Xbox for reference):
 
-Left joystick:  Movement on the XY plane
+Left joystick:  **Movement on the XY plane**
 
-LT/RT: Movement on the Z-axis (LT - Downwards; RT - Upwards)
+LT/RT: **Movement on the Z-axis (LT - Downwards; RT - Upwards)**
 
-Right joystick X-axis (aka left-right): Turn around
+Right joystick X-axis (aka left-right): **Turn around**
 
-Right joystick Y-axis (aka up-down): Camera pitch
+Right joystick Y-axis (aka up-down): **Camera pitch**
 
-Top face button ('Y'): Toggle drone
+Top face button ('Y'): **Toggle drone**
 
 ### VR controllers (Meta Quest 3 for reference):
 
-Left controller joystick: Movement on the XY plane
+Left controller joystick: **Movement on the XY plane**
 
-Left controller Trigger/Right controller Trigger: Movement on the Z-axis (LT - Downwards; RT - Upwards)
+Left controller Trigger/Right controller Trigger: **Movement on the Z-axis (LT - Downwards; RT - Upwards)**
 
-Right controller joystick X-axis (aka left-right ): Look around
+Right controller joystick X-axis (aka left-right ): **Look around**
 
-Right controller joystick Y-axis (aka up-down): Camera pitch
+Right controller joystick Y-axis (aka up-down): **Camera pitch**
 
-Right controller top face button ('B'): Toggle drone
+Right controller top face button ('B'): **Toggle drone**
 
 
 -----------------------------------------------------------------------------------
