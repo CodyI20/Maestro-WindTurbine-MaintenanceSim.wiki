@@ -68,11 +68,15 @@ Right controller joystick Y-axis (aka up-down): **Camera pitch**
 
 Right controller top face button ('B'): **Toggle drone**
 
+<img width="1535" height="679" alt="image" src="https://github.com/user-attachments/assets/7807e388-976e-485b-bb30-13d823a88822" />
+
 
 -----------------------------------------------------------------------------------
 
 
-_**NOTE: The Up/Down camera look movement is clamped to avoid unnatural behavior.**_
+_**NOTE 1: The Up/Down camera look movement is clamped to avoid unnatural behavior.**_
+
+_**NOTE 2: These keybinds represent the default layout. The application will have a settings menu which will allow users to change the input mappings**_
 
 
 ## TV
