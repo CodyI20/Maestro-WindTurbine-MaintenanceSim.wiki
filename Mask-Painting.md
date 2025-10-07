@@ -28,7 +28,7 @@ The result of this, we then use to set the opacity of the texture applied. A "Te
 
 <img width="683" height="781" alt="image" src="https://github.com/user-attachments/assets/e36953ab-393a-4ab4-964c-ba3e62cab62a" />
 
-## Creating a Blueprint used as Canvas
+## Creating a Canvas Blueprint
 
 Our goal is to first create a dynamic material instance, used for the current run of the game, and then check for any collisions, happening across a certain distance and direction we choose using raycasts. For our example we created a separate blueprint, which is a simple cylinder. This will the origin and direction for our raycast. If collisions happen, we would then pass the collision info in form of UV coordinates to the materials, and start drawing. In order to be able to get UV collision info, you will first have to go to Project Settings, search for "Support UV From Hit Results", and turn it on. This option is off by default, and when activated, the project needs to be restarted in order to function properly.
 
