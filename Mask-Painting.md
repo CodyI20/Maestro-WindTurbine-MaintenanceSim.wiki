@@ -30,8 +30,24 @@ The result of this, we then use to set the opacity of the texture applied. A "Te
 
 ## Creating a Blueprint used as Canvas
 
-Our goal is to first create a dynamic material instance, used for the current run of the game, and then check for any collisions, happening across a certain distance and direction we choose. For our example, we created a separate blueprint, which is a simple cylinder
+Our goal is to first create a dynamic material instance, used for the current run of the game, and then check for any collisions, happening across a certain distance and direction we choose using raycasts. For our example we created a separate blueprint, which is a simple cylinder. This will the origin and direction for our raycast. If collisions happen, we would then pass the collision info in form of UV coordinates to the materials, and start drawing. In order to be able to get UV collision info, you will first have to go to Project Settings, search for "Support UV From Hit Results", and turn it on. This option is off by default, and when activated, the project needs to be restarted in order to function properly.
 
+First we start by clearing from the BeginPlay function. In there, we clear the RT, create a material instance, set the RT parameter of the material, and create a copy of the RT, in order to keep what has been drawn previously.
 
+<img width="1186" height="821" alt="image" src="https://github.com/user-attachments/assets/07d1259d-73a5-4a42-b543-cfb3af088491" />
 
+With every event tick, we update the copy of the RT, in order to keep the older changes.
 
+<img width="1337" height="510" alt="image" src="https://github.com/user-attachments/assets/fbb269d9-c804-4160-ba2d-a122936dac67" />
+
+We then get the location of the blueprint we created earlier, and calculate the origin we want to cast from, as well as the direction we want to cast to.
+
+<img width="1161" height="347" alt="image" src="https://github.com/user-attachments/assets/5c6c41f0-33e8-450a-b3c5-b47c04a49648" />
+
+Then we perform the actual raycast, and pass over the collision info in terms of UV to the material instance, with the help of the setting we activated. 
+
+<img width="1229" height="437" alt="image" src="https://github.com/user-attachments/assets/28ea8521-f907-49f7-b657-d14d4e62ef43" />
+
+We then confirm what we did by calling "Draw Material" for our material instance, and ending the draw call.
+
+<img width="1159" height="484" alt="image" src="https://github.com/user-attachments/assets/839a4d39-c9d5-47e5-8243-7406c1df6793" />
