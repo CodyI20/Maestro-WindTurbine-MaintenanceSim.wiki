@@ -43,6 +43,12 @@ To prevent the player from catapulting themselves high up, instead of climbing i
 
 The player should only be allowed to climb up a certain local height. For that, some more blueprint code was added. A current height is being updated as the character progressively climbs down. The code checks whether the character is higher up than the current height value, and if so, slides the player down towards the last saved height, in case the hands are not holding on to something. 
 
-<img width="1180" height="337" alt="image" src="https://github.com/user-attachments/assets/1c3ccb25-5e31-4833-8a9e-f40ae1037346" />
+<img width="1301" height="493" alt="image" src="https://github.com/user-attachments/assets/46b405d9-4bda-43aa-896d-3b4188933d76" />
 <img width="1073" height="512" alt="image" src="https://github.com/user-attachments/assets/0f40446b-81ca-4b01-b39b-55e32e97a199" />
 <img width="841" height="295" alt="image" src="https://github.com/user-attachments/assets/f897b8e9-2e29-488f-b817-ceaf0d21cc2f" />
+
+## Max height and pulling up functionality
+
+A fail safe had to be implemented, in case the player accidentally climbs lower than the expected spot. To make it realistic, we decided to have the player pulled up, instead of them having to climb back. This new action was mapped for a single button (Oculus: Right Controller, A button), which toggles this action. To prevent the player from being pulled up into infinity, a max height was also added to the climbing functionality. This variable is set based on the height the player starts at, meaning the start height = max height.
+
+<img width="1109" height="324" alt="image" src="https://github.com/user-attachments/assets/a733f4b6-3dce-4a0e-9b29-0295c6da88ef" />
