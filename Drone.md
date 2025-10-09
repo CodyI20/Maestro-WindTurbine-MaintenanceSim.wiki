@@ -26,7 +26,7 @@ Unreal Engine uses a smart system for the input commands, which allows for easy 
 
 The bottom level contains a list of Input Triggers and Input Modifiers for each user input, which you can use to determine how an input's raw value is filtered or processed, and what restrictions it must meet in order to drive the Input Action at the top of its hierarchy.>>[Unreal Engine Documentation  - Enhanced Input](https://dev.epicgames.com/documentation/en-us/unreal-engine/enhanced-input-in-unreal-engine#:~:text=The%20basic%20structure,of%20its%20hierarchy.)
 
-Currently, the project uses the default Input Mapping Context (IMC for short), namely the "IMC_Default". It is, however, adapted to the needs of the application, with new actions ("IA_Toggle", "IA_UpDown") and updated previously existing ones.
+Currently, the project uses the default Input Mapping Context (IMC for short), namely the "IMC_Default_Main". It is, however, adapted to the needs of the application, with new actions ("IA_Toggle", "IA_UpDown") and updated previously existing ones.
 
 # Controls
 
