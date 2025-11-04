@@ -15,6 +15,12 @@ https://github.com/user-attachments/assets/49ecb2b9-56f7-482c-81c7-1dd17fdf1eb3
 This is the pre-alpha VR gameplay footage of the drone with all the interactions present in the version.
 
 
+https://github.com/user-attachments/assets/f90c4f99-7f87-4e6d-9dc0-dcb2868f0cfa
+
+This is the alpha VR gameplay footage of the drone. To control the drone, the player needs to enter an area, currently marked on the ground with a white plane, and press the drone interaction button. It also includes the textured drone created by our artist Jassim Johnson.
+
+
+
 
 
 # Process
