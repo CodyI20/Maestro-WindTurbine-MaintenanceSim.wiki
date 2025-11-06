@@ -7,4 +7,6 @@ The drone arm is a huge part of the project. It allows the operator to use the m
 
 [VIDEOS]
 
-# Why i
+# How to use
+
+While piloting the drone, move your left arm (with the left controller in hand. It behaves like a real arm, so any movement should feel smooth, natural and intuitive.
