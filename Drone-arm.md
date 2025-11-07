@@ -10,3 +10,11 @@ The drone arm is a huge part of the project. It allows the operator to use the m
 # How to use
 
 While piloting the drone, move your left arm (with the left controller in hand. It behaves like a real arm, so any movement should feel smooth, natural and intuitive.
+
+# Process
+
+In order to develop this arm, the following pieces were required:
+
+1. A skeletal limb mesh (robot arm) - Made by Jassim
+2. An animation blueprint with a FABRIK node as well as a "Final Transform" variable of type Transform to go into FABRIK's effector pin
+3. The blueprints for the character and drone
