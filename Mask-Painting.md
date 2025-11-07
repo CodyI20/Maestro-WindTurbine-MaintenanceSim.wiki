@@ -2,7 +2,7 @@ https://github.com/user-attachments/assets/df16ce20-f62f-4078-acc2-d930fb4be4ce
 
 # Research
 
-As there were no tutorials about applying mask mapping in a VR context, base version Unreal Engine tutorials were followed instead:
+The following tutorial was followed to implement this feature:
 <br>
 https://www.youtube.com/watch?v=299LOiYvfi4
 <br>
