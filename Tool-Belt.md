@@ -14,9 +14,11 @@ With this, the available slots are then filled up with items from BeginPlay, unt
 
 # Belt & Item Slots
 Scene Components would serve as reference points for location and rotation, for both the slots and the belt.<br>
-To rotate all objects uniformly, the only the belt was made to rotate, when the minimum degrees for application have been reached.<br>
+To rotate all objects uniformly, the only the belt was made to rotate,<br>
+when the minimum degrees for application have been reached.<br>
 As children of the belt, the item slots themselves, and as such the items that are tied to them, would rotate as well.<br>
-The code handling the items slots was of course made so that any number of item slots would be compatible to be attached to the belt.
+The code handling the items slots was of course made so that any number of item slots<br>
+would be compatible to be attached to the belt.
 
 <img width="507" height="73" alt="image" src="https://github.com/user-attachments/assets/e953c4e9-f7c6-4310-90f2-8822751e9862" />
 
@@ -24,7 +26,7 @@ The code handling the items slots was of course made so that any number of item 
 To prevent the feeling of the belt being stuck to the head instead of the hip, a boundary was set,<br>
 that needs to be crossed in order for the rotation to happen.<br>
 This means that the character first needs to have a difference of 60° for example, before the belt starts adjusting<br>
-its rotation to be aligned with the characters orientation once more.
+its rotation to be aligned with the characters orientation once more.<br>
 To achieve this, the rotator node was used to calculate the rotation difference in degrees. 
 
 <img width="900" height="360" alt="image" src="https://github.com/user-attachments/assets/8ad43b7c-e8d3-4e17-8079-e28bb1a84393" />
@@ -33,8 +35,10 @@ To achieve this, the rotator node was used to calculate the rotation difference 
 
 # Physics based Slot Items
 To increase immersion, the items fixed onto the belt would have physics enabled.<br>
-This however, means that those items could not be simply made children of the slots, as they would simply fall off, without holding the position.<br>
-The solution for this applied, was to reapply the position in blueprint, whenever it turned out to be different than what is expected.<br>
+This however, means that those items could not be simply made children of the slots,<br>
+as they would simply fall off, without holding the position.<br>
+The solution for this applied, was to reapply the position in blueprint,<br>
+whenever it turned out to be different than what is expected.<br>
 There are more issues related to that decision though, as belt items would then also rotate while still attached as well.<br>
 By changing the friction values, as well as the mass, based on if the item was bound or not, this problem was prevented.
 
@@ -42,7 +46,8 @@ By changing the friction values, as well as the mass, based on if the item was b
 
 # Resetting Slot Items
 When an item is unbound from the belt, and no hand is holding onto it anymore, a timer starts running.<br>
-After running out, all values that describe the current state of that belt object are reset, and the position is held onto once more.
+After running out, all values that describe the current state of that belt object are reset,<br>
+and the position is held onto once more.
 
 <img width="1257" height="379" alt="image" src="https://github.com/user-attachments/assets/4babd89a-59e3-40f3-b966-b7af9572780f" />
 
