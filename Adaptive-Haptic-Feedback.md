@@ -1,3 +1,7 @@
+
+https://github.com/user-attachments/assets/48e89d41-9ec7-4eca-b9b6-32855bdae13b
+
+
 # Introduction
 Some instruments need haptic feedback implementation, which results in vibration feedback in the VR Controllers.<br>
 One of those instruments is the bristle blaster, a tool used to scrape off protective coatings.<br>
