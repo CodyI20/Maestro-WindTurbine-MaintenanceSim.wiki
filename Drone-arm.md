@@ -1,9 +1,8 @@
-
-https://github.com/user-attachments/assets/81cf03d2-ffe5-44e7-bfca-1550356bcf44
-
 # Overview
 
 The drone arm is a huge part of the project. It allows the operator to use the maintenance tools, such as the bristle blaster and paint brush on the drone. Below you can find showcase videos of the development stages it underwent.
+
+https://github.com/user-attachments/assets/81cf03d2-ffe5-44e7-bfca-1550356bcf44
 
 https://github.com/user-attachments/assets/38453403-442a-4456-bc88-acc5128ef212
 
