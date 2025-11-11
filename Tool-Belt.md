@@ -1,3 +1,6 @@
+
+https://github.com/user-attachments/assets/f8de04e4-97f0-41b0-a44b-d81c606978f4
+
 # Introduction
 To always have the instruments to be used close to you, a belt was implemented.<br>
 This was not just a quality of life decision, but also a safety measure, in case the item got dropped or were thrown away.<br>
