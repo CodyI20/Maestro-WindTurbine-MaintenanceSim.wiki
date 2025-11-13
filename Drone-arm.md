@@ -10,7 +10,7 @@ https://github.com/user-attachments/assets/38453403-442a-4456-bc88-acc5128ef212
 
 While piloting the drone, move your left arm (with the left controller in hand. It behaves like a real arm, so any movement should feel smooth, natural and intuitive.
 
-# Process
+# Development Process
 
 In order to develop this arm, the following pieces were required:
 
