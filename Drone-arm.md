@@ -32,11 +32,11 @@ Inside the EventGraph of the drone_pawn, setting up the references and intializi
 
 Inside the animation BP:
 
-<img width="1217" height="462" alt="image" src="https://github.com/user-attachments/assets/c9e1680c-7480-415f-a96a-29ccd6f7eb81" />
+<img width="1500" height="462" alt="animation_graph" src="https://github.com/user-attachments/assets/c9e1680c-7480-415f-a96a-29ccd6f7eb81" />
 
-<img width="494" height="631" alt="image" src="https://github.com/user-attachments/assets/d1b44f69-392f-4a60-b90f-8768bd56e12e" />
+<img width="494" height="631" alt="FABRIK details" src="https://github.com/user-attachments/assets/d1b44f69-392f-4a60-b90f-8768bd56e12e" />
 
-<img width="1920" height="450" alt="image" src="https://github.com/user-attachments/assets/613c87e0-7cdc-48ec-b886-f4b9b2a24f36" />
+<img width="1920" height="450" alt="animation_event_graph" src="https://github.com/user-attachments/assets/613c87e0-7cdc-48ec-b886-f4b9b2a24f36" />
 
 The EventGraph of the animation takes care of setting the effector transform pin, based on the current relative controller location as well as an offset, which is fixed for now, but will change to a custom dynamically allocated one, based on a player's height and arm length.
 
