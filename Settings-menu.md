@@ -10,6 +10,17 @@ Pressing the <img width="29" height="30" alt="VR_Menu_Button_White" src="https:/
 
 It is a **handheld menu** on the left controller, meaning that you can interact with it using the right controller.
 
-Point at the menu -> RT( Right trigger ) to select -> RG ( Right grip )
+- Point at the menu
+- RT( Right trigger ) to select or press
+- RG ( Right grip ) to drag sliders
+
+Once the modifications are satisfactory, use the RT to press the " Save changes " button. This will apply everything to both your current session and the settings file in your disk.
+
+# Development process
+
+The settings menu consists of UMG front end and blueprints backend. 
+
+Front-end: Adds the tabs, buttons and some surface connections between them, such as switching a tab when its button is pressed, or making sliders change value when being dragged
+Back-end: Adds functionality to buttons, such as the movement speed changing when the slider value gets modified or the settings being saved when the respective button gets pressed
 
 
